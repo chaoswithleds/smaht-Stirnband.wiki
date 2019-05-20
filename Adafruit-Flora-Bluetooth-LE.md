@@ -1,20 +1,21 @@
-# PINS
-Input
-3,3v
-GND
-Ground
-TX
-DATA - Output
-RX
-DATA - Input
+## PINS
+* Input
+ * 3,3v
+* GND
+ * Ground
+* TX
+ * DATA - Output
+* RX
+ * DATA - Input
+
 Mode
 	•	Schaltet zwischen den Command und Data mode
 	•	braucht auch 3,3v
 	•	Die beiden Modi sind:
-	⁃	Command Mode (High )
-	⁃	UART/DATA (Low)
+	      ⁃	Command Mode (High )
+	      ⁃	UART/DATA (Low)
 	•	Kann man auslassen, wird dann vom Switch auf dem Bord belegt. Der pin überlagert den Switch
-	⁃	Dann muss der CTS mit GND verbunden sein!!!
+	      ⁃	Dann muss der CTS mit GND verbunden sein!!!
 
 ———————————————————————————————————————————
 MODI
