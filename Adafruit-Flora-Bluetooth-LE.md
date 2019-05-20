@@ -1,3 +1,5 @@
+# Adafruit Flora Bluefruit LE
+
 - [Adafruit Flora Bluefruit LE](#adafruit-flora-bluefruit-le)
   - [PINS](#pins)
   - [MODI](#modi)
@@ -22,7 +24,7 @@
     - Kann man auslassen, wird dann vom Switch auf dem Bord belegt. Der pin überlagert den Switch
     - Dann muss der CTS mit GND verbunden sein!!!
 
-———————————————————————————————————————————
+————————————————————————————————
 ## MODI
 
 ### Data Mode
@@ -34,7 +36,7 @@
 - AT-style Kommandos Möglich
 
 
-———————————————————————————————————————————
+—————————————————————————————————
 ## Beispiele mit Beispiel Code
 
 ### BLEUart
@@ -52,4 +54,4 @@
 - Mode = CMD Mode
 - https://learn.adafruit.com/adafruit-flora-bluefruit-le/uribeacon
 
-———————————————————————————————————————————
+——————————————————————————————————
